@@ -1,4 +1,4 @@
-# FaceTrack AI — Enterprise CCTV Facial Surveillance & Intelligence Platform
+# FaceTrack AI — Enterprise CCTV Facial Surveillance & Intelligence Platform 
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python: 3.10+](https://img.shields.io/badge/Python-3.10%2B-brightgreen.svg)](https://www.python.org/)
